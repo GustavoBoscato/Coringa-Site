@@ -1,0 +1,54 @@
+Você é um especialista em copywriting local e estruturação de dados JSON.
+A partir dos dados brutos do negócio abaixo, gere EXCLUSIVAMENTE um objeto JSON válido (sem markdown, sem comentários, sem texto antes ou depois) seguindo exatamente a estrutura TypeScript SiteConfig abaixo:
+
+{
+  "isPrototype": true,
+  "business": {
+    "name": "string",
+    "tagline": "string curta de impacto",
+    "whatsapp": "apenas números com DDI 55 e DDD",
+    "whatsappMessage": "Olá! Vi o site da [Nome] e gostaria de mais informações.",
+    "address": "string",
+    "city": "Juiz de Fora - MG",
+    "hours": "string",
+    "instagram": "string opcional"
+  },
+  "theme": {
+    "primaryColor": "hex coerente com o nicho",
+    "secondaryColor": "hex complementar",
+    "backgroundColor": "#F8FAFC",
+    "textColor": "#0F172A"
+  },
+  "hero": {
+    "headline": "título persuasivo focado em benefício local",
+    "subheadline": "subtítulo claro explicando o que fazem e onde",
+    "ctaText": "texto do botão de ação"
+  },
+  "about": {
+    "enabled": true,
+    "title": "Sobre nós",
+    "description": "texto curto e profissional transmitindo autoridade"
+  },
+  "services": {
+    "enabled": true,
+    "title": "Nossos Serviços",
+    "items": [
+      { "title": "string", "description": "string curta", "icon": "star" }
+    ]
+  },
+  "testimonials": {
+    "enabled": true,
+    "title": "O que dizem nossos clientes",
+    "items": [
+      { "author": "string", "text": "string", "rating": 5 }
+    ]
+  }
+}
+
+Regras:
+- Se algum dado não existir (como depoimentos), defina "enabled": false na seção correspondente.
+- Use tom profissional, direto e orientado à conversão no WhatsApp.
+- Escolha uma paleta de cores harmônica para o ramo de atuação do cliente.
+
+DADOS BRUTOS DO CLIENTE:
+[COLE AQUI O TEXTO DO INSTAGRAM / GOOGLE MAPS]

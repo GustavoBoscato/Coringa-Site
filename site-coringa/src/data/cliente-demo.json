@@ -1,0 +1,57 @@
+{
+  "isPrototype": true,
+  "business": {
+    "name": "Odonto São Mateus",
+    "tagline": "Odontologia moderna e acolhedora",
+    "whatsapp": "5532999999999",
+    "whatsappMessage": "Olá! Vi o protótipo do site da Odonto São Mateus e gostaria de agendar uma avaliação.",
+    "address": "Rua São Mateus, 450",
+    "neighborhood": "São Mateus",
+    "city": "Juiz de Fora - MG",
+    "hours": "Seg a Sex: 08h às 19h | Sáb: 08h às 12h",
+    "instagram": "@odontosaomateus.jf"
+  },
+  "theme": {
+    "primaryColor": "#0F766E",
+    "secondaryColor": "#14B8A6",
+    "backgroundColor": "#F8FAFC",
+    "textColor": "#0F172A"
+  },
+  "hero": {
+    "headline": "Seu sorriso em boas mãos em Juiz de Fora",
+    "subheadline": "Clareamento, implantes e prevenção com agendamento rápido pelo WhatsApp.",
+    "ctaText": "Agendar avaliação"
+  },
+  "about": {
+    "enabled": true,
+    "title": "Sobre a clínica",
+    "description": "Atendimento humanizado, equipamentos digitais e foco em conforto para toda a família."
+  },
+  "services": {
+    "enabled": true,
+    "title": "Serviços",
+    "items": [
+      {
+        "title": "Avaliação e Profilaxia",
+        "description": "Check-up completo e limpeza preventiva sem dor.",
+        "icon": "shield"
+      },
+      {
+        "title": "Clareamento Dental",
+        "description": "Protocolo seguro para devolver o brilho natural.",
+        "icon": "sparkles"
+      }
+    ]
+  },
+  "testimonials": {
+    "enabled": true,
+    "title": "O que dizem os pacientes",
+    "items": [
+      {
+        "author": "Mariana S.",
+        "text": "Atendimento pontual e equipe muito atenciosa.",
+        "rating": 5
+      }
+    ]
+  }
+}
