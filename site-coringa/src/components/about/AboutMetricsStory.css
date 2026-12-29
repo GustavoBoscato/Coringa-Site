@@ -1,0 +1,109 @@
+.about-metrics {
+  padding: 4rem 0;
+}
+
+.about-metrics-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  padding: 2rem 1.5rem;
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.about-metrics-card--solo {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-metrics-story {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.about-metrics-card--solo .about-metrics-story {
+  align-items: center;
+}
+
+.about-metrics-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 9999px;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  color: var(--color-primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.about-metrics-desc {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--color-muted);
+}
+
+.about-metrics-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+}
+
+.about-metric-box {
+  padding: 1.25rem 1.35rem;
+  border-radius: var(--radius-card);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.about-metric-box:hover {
+  transform: translateY(-2px);
+}
+
+.about-metric-value {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--color-primary);
+}
+
+.about-metric-label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-muted);
+}
+
+@media (min-width: 640px) {
+  .about-metrics-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 820px) {
+  .about-metrics-card {
+    padding: 2.75rem;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 2.5rem;
+  }
+
+  .about-metrics-card--solo {
+    grid-template-columns: 1fr;
+  }
+
+  .about-metrics-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,57 +1,119 @@
 {
   "isPrototype": true,
   "business": {
-    "name": "Odonto São Mateus",
-    "tagline": "Odontologia moderna e acolhedora",
-    "whatsapp": "5532999999999",
-    "whatsappMessage": "Olá! Vi o protótipo do site da Odonto São Mateus e gostaria de agendar uma avaliação.",
-    "address": "Rua São Mateus, 450",
-    "neighborhood": "São Mateus",
+    "name": "Dr. Eduardo Stehling",
+    "tagline": "Cirurgia e Traumatologia Bucomaxilofacial • Juiz de Fora",
     "city": "Juiz de Fora - MG",
-    "hours": "Seg a Sex: 08h às 19h | Sáb: 08h às 12h",
-    "instagram": "@odontosaomateus.jf"
+    "address": "Av. Barão do Rio Branco, 2817 - Sala 1405, Centro, Juiz de Fora - MG",
+    "hours": "Seg a Sex: 08h às 18h | Atendimento com hora marcada",
+    "whatsapp": "5532999026666",
+    "whatsappMessage": "Olá! Vi o site do Dr. Eduardo Stehling e gostaria de agendar uma consulta de avaliação.",
+    "instagram": "@eduardo.stehling",
+    "email": ""
   },
   "theme": {
-    "primaryColor": "#0F766E",
-    "secondaryColor": "#14B8A6",
-    "backgroundColor": "#F8FAFC",
-    "textColor": "#0F172A"
+    "presetId": "clinica-suica",
+    "primaryColor": "#111827",
+    "secondaryColor": "#0F766E",
+    "backgroundColor": "#FFFFFF",
+    "textColor": "#09090B"
+  },
+  "header": {
+    "variant": "classic"
   },
   "hero": {
-    "headline": "Seu sorriso em boas mãos em Juiz de Fora",
-    "subheadline": "Clareamento, implantes e prevenção com agendamento rápido pelo WhatsApp.",
-    "ctaText": "Agendar avaliação"
-  },
-  "about": {
-    "enabled": true,
-    "title": "Sobre a clínica",
-    "description": "Atendimento humanizado, equipamentos digitais e foco em conforto para toda a família."
+    "variant": "split-owner",
+    "headline": "Cirurgia Bucomaxilofacial com rigor científico e experiência hospitalar",
+    "subheadline": "Cirurgia ortognática, tratamento da ATM, implantes e reconstrução facial conduzidos por Mestre (UERJ), Doutor (UNICAMP) e professor da UFJF, com atuação no HU/UFJF e fellowship nos EUA.",
+    "ctaText": "Agendar avaliação pelo WhatsApp",
+    "backgroundImageUrl": "",
+    "galleryImages": [],
+    "ownerPhoto": {
+      "enabled": true,
+      "imageUrl": "/images/eduardo-stehling.jpg",
+      "name": "Dr. Eduardo Stehling",
+      "role": "Cirurgião Bucomaxilofacial • Prof. UFJF"
+    }
   },
   "services": {
     "enabled": true,
-    "title": "Serviços",
+    "title": "Procedimentos e Especialidades",
+    "layout": "carousel",
     "items": [
       {
-        "title": "Avaliação e Profilaxia",
-        "description": "Check-up completo e limpeza preventiva sem dor.",
-        "icon": "shield"
+        "title": "Cirurgia Ortognática",
+        "description": "Planejamento e correção cirúrgica de deformidades dentofaciais como retrognatismo, prognatismo, hipoplasias maxilares e assimetrias faciais.",
+        "icon": "sparkles",
+        "imageUrl": "/images/servico-ortognatica.jpg"
       },
       {
-        "title": "Clareamento Dental",
-        "description": "Protocolo seguro para devolver o brilho natural.",
-        "icon": "sparkles"
+        "title": "Cirurgia e Disfunção da ATM",
+        "description": "Diagnóstico e condução clínica ou cirúrgica de dores e disfunções da articulação temporomandibular, incluindo próteses articulares.",
+        "icon": "stethoscope",
+        "imageUrl": "/images/servico-atm.jpg"
+      },
+      {
+        "title": "Implantodontia e Reabilitação Oral",
+        "description": "Reabilitação com implantes dentários planejada para restabelecer função mastigatória, estabilidade óssea e segurança a longo prazo.",
+        "icon": "smile",
+        "imageUrl": "/images/servico-implantes.jpg"
+      },
+      {
+        "title": "Deformidades Craniofaciais",
+        "description": "Abordagem especializada de alterações estruturais da face e dos maxilares, aliando precisão cirúrgica e acompanhamento multidisciplinar.",
+        "icon": "shield",
+        "imageUrl": "/images/servico-deformidades.jpg"
+      },
+      {
+        "title": "Traumas e Fraturas Faciais",
+        "description": "Tratamento cirúrgico de fraturas e traumatismos da face, priorizando restauração anatômica, função e suporte hospitalar adequado.",
+        "icon": "heart",
+        "imageUrl": "/images/servico-traumas.jpg"
+      },
+      {
+        "title": "Patologias e Cirurgias Reconstrutivas",
+        "description": "Avaliação e tratamento de lesões e tumores da face e da cavidade bucal com técnicas reconstrutivas individualizadas.",
+        "icon": "check-circle",
+        "imageUrl": "/images/servico-patologias.jpg"
+      }
+    ]
+  },
+  "about": {
+    "enabled": true,
+    "variant": "metrics-story",
+    "title": "Prática hospitalar, pesquisa acadêmica e cuidado individualizado",
+    "description": "Especialista em Cirurgia e Traumatologia Bucomaxilofacial, Implantodontia e Gestão Estratégica em Saúde. Mestre pela UERJ, Doutor pela UNICAMP e com fellowship em cirurgia ortognática nos Estados Unidos, o Dr. Eduardo Stehling Urbano é docente da UFJF e cirurgião do Hospital Universitário (HU/UFJF), unindo base científica e atendimento criterioso na Av. Barão do Rio Branco.",
+    "imageUrl": "",
+    "metrics": [
+      { "value": "UFJF / HU", "label": "docente e cirurgião hospitalar" },
+      { "value": "Mestre e Dr.", "label": "UERJ e UNICAMP" },
+      { "value": "EUA", "label": "fellowship em ortognática" }
+    ],
+    "steps": [
+      {
+        "title": "Agendamento no consultório",
+        "description": "Entre em contato pelo WhatsApp (32) 99902-6666 ou telefone (32) 3213-5104 para agendar sua avaliação no Centro."
+      },
+      {
+        "title": "Avaliação e planejamento detalhado",
+        "description": "Exame clínico criterioso, revisão de imagens e explicação transparente das indicações, etapas e cuidados do procedimento."
+      },
+      {
+        "title": "Condução segura e pós-operatório",
+        "description": "Execução técnica rigorosa, suporte hospitalar quando indicado e acompanhamento próximo em todas as fases da recuperação."
       }
     ]
   },
   "testimonials": {
-    "enabled": true,
+    "enabled": false,
+    "variant": "google-badge",
     "title": "O que dizem os pacientes",
-    "items": [
-      {
-        "author": "Mariana S.",
-        "text": "Atendimento pontual e equipe muito atenciosa.",
-        "rating": 5
-      }
-    ]
+    "googleRating": 5.0,
+    "totalReviews": 0,
+    "items": []
+  },
+  "contact": {
+    "variant": "map-split",
+    "title": "Consultório e Agendamento"
   }
 }

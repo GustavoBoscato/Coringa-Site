@@ -6,6 +6,15 @@
   --color-muted: #475569;
   --color-border: #e2e8f0;
   --color-surface: #ffffff;
+  --radius-card: 0.75rem;
+  --radius-button: 0.625rem;
+  --font-heading: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --header-offset: 5.5rem;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 * {
@@ -15,16 +24,32 @@
 }
 
 body {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: var(--font-body);
   background-color: var(--color-bg);
   color: var(--color-text);
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
 }
 
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+}
+
 a {
   text-decoration: none;
   color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+section[id] {
+  scroll-margin-top: var(--header-offset);
 }
 
 .container {

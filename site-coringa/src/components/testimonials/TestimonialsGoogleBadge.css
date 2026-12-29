@@ -1,0 +1,168 @@
+.testimonials-google {
+  padding: 4rem 0;
+}
+
+.testimonials-google-top {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2.25rem;
+}
+
+.testimonials-google-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.testimonials-google-subtitle {
+  font-size: 0.95rem;
+  color: var(--color-muted);
+}
+
+/* Selo consolidado do Google */
+.testimonials-google-badge {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.06);
+  align-self: flex-start;
+}
+
+.testimonials-google-score {
+  font-family: var(--font-heading);
+  font-size: 2.25rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--color-text);
+}
+
+.testimonials-google-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.testimonials-google-stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  color: #f59e0b;
+}
+
+.testimonials-star-empty {
+  color: var(--color-border);
+}
+
+.testimonials-google-count {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
+.testimonials-google-count strong {
+  color: var(--color-text);
+}
+
+/* Grade de avaliações */
+.testimonials-google-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.testimonials-google-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.testimonials-google-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-primary);
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.08);
+}
+
+.testimonials-google-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.testimonials-google-author {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.testimonials-google-avatar {
+  flex-shrink: 0;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-primary);
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.testimonials-google-author-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.testimonials-google-author-name {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--color-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.testimonials-google-verified {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.72rem;
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.testimonials-google-text {
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--color-text);
+}
+
+@media (min-width: 768px) {
+  .testimonials-google-top {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+
+  .testimonials-google-badge {
+    align-self: auto;
+  }
+
+  .testimonials-google-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

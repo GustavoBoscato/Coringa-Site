@@ -1,43 +1,105 @@
-import { MessageCircle } from "lucide-react";
-import type { SiteConfig } from "../types/siteConfig";
+import { useState } from "react";
+import { Menu, MessageCircle, X } from "lucide-react";
+import type { HeaderVariant, SiteConfig } from "../types/siteConfig";
+import "./Header.css";
 
 interface HeaderProps {
   business: SiteConfig["business"];
+  variant?: HeaderVariant;
   isPrototype?: boolean;
   whatsappUrl: string;
+  sections: {
+    services: boolean;
+    about: boolean;
+    testimonials: boolean;
+  };
 }
 
-export function Header({ business, isPrototype, whatsappUrl }: HeaderProps) {
+interface NavLinkItem {
+  label: string;
+  href: string;
+  visible: boolean;
+}
+
+export function Header({
+  business,
+  variant = "classic",
+  isPrototype,
+  whatsappUrl,
+  sections,
+}: HeaderProps) {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  const navLinks: NavLinkItem[] = [
+    { label: "Início", href: "#inicio", visible: true },
+    { label: "Serviços", href: "#servicos", visible: sections.services },
+    { label: "Sobre", href: "#sobre", visible: sections.about },
+    { label: "Depoimentos", href: "#depoimentos", visible: sections.testimonials },
+    { label: "Contato", href: "#contato", visible: true },
+  ].filter((link) => link.visible);
+
+  const isFloating = variant === "floating-pill";
+
   return (
     <>
       {isPrototype && (
-        <div className="bg-slate-900 px-4 py-2 text-center text-xs font-medium text-slate-200">
-          Protótipo exclusivo criado para <strong className="text-white">{business.name}</strong>
+        <div className="prototype-banner">
+          Protótipo exclusivo criado para <strong>{business.name}</strong>
         </div>
       )}
 
-      <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-sm">
-        <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3">
-          <div>
-            <span
-              className="text-lg font-bold tracking-tight"
-              style={{ color: "var(--color-primary)" }}
-            >
-              {business.name}
-            </span>
-            <p className="text-xs text-slate-500">{business.city}</p>
-          </div>
-          <a
-            href={whatsappUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold text-white transition-opacity hover:opacity-90"
-            style={{ backgroundColor: "var(--color-primary)" }}
-          >
-            <MessageCircle className="h-4 w-4" />
-            Falar agora
+      <header className={`site-header ${isFloating ? "site-header--floating" : ""}`}>
+        <div className="container header-content">
+          <a href="#inicio" className="header-brand">
+            <span className="header-brand-name">{business.name}</span>
+            <p className="header-brand-city">{business.city}</p>
           </a>
+
+          <nav className="header-nav" aria-label="Navegação principal">
+            {navLinks.map((link) => (
+              <a key={link.href} href={link.href} className="header-nav-link">
+                {link.label}
+              </a>
+            ))}
+          </nav>
+
+          <div className="header-actions">
+            <a
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="header-cta"
+            >
+              <MessageCircle size={16} />
+              <span className="header-cta-label">Falar agora</span>
+            </a>
+
+            <button
+              type="button"
+              className="header-menu-toggle"
+              aria-label={mobileMenuOpen ? "Fechar menu" : "Abrir menu"}
+              aria-expanded={mobileMenuOpen}
+              onClick={() => setMobileMenuOpen((prev) => !prev)}
+            >
+              {mobileMenuOpen ? <X size={20} /> : <Menu size={20} />}
+            </button>
+          </div>
         </div>
+
+        {mobileMenuOpen && (
+          <nav className="header-mobile-nav" aria-label="Navegação mobile">
+            {navLinks.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                className="header-mobile-link"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                {link.label}
+              </a>
+            ))}
+          </nav>
+        )}
       </header>
     </>
   );
